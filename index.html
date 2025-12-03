@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+</head>
+<body class="bg-[#c0d3cf]">
+     <div class=" h-screen flex justify-center items-center ">
+        <div class="h-[90vh] w-[300px] bg-white text-white rounded-[20px] overflow-hidden  ">
+
+            <div class=" h-[39.6%] bg-[#0b2538] px-4 pt-2 text-[12px]">
+                <div class="flex justify-between shadow-lg">
+                    <span> 1.12</span>
+                    <div>
+                        <i class="fa-solid fa-wifi"></i>
+                        <i class="fa-solid fa-signal"></i>
+                        <i class="fa-solid fa-battery-full"></i>
+                    </div>
+                </div>
+
+                <div  class=" px-4 py-2 ">
+                     
+                    <div class="text-center text-xl "> Calculator</div>
+
+
+                    <div id="display" class="text-2xl flex items-end justify-end h-[130px] ">
+                        5689
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="h-[0.4%] bg-linear-to-r from-[#63747c] to-[#0a2436] "></div>
+
+            <div class="grid grid-cols-4 gap-3 bg-[#0b2b44] h-[60%] px-4 py-2">
+                <button class="  bg-[#1c415f] text-[#d6726e] rounded-xl shadow-md" onclick="cls()">AC</button>
+                <button class="  bg-[#1c415f] rounded-xl shadow-md " onclick="dis(0) ">0</button>
+                <button class="  bg-[#1c415f] rounded-xl shadow-md" onclick="dis('')">()</button>
+                <button class="  bg-[#1c415f] rounded-xl shadow-md" onclick="dis('/')"><i class="fa-solid fa-divide"></i></button>
+
+                <button class="  bg-[#1c415f] rounded-xl shadow-md" onclick="dis(7)">7</button>
+                <button class="  bg-[#1c415f] rounded-xl shadow-md" onclick="dis(8)">8</button>
+                <button class="  bg-[#1c415f] rounded-xl shadow-md " onclick="dis(9)">9</button>
+                <button class="  bg-[#1c415f] rounded-xl shadow-md" onclick="dis('*')">*</button>
+
+                <button class=" bg-[#1c415f] rounded-xl shadow-md " onclick="dis(4)">4</button>
+                <button class="  bg-[#1c415f] rounded-xl shadow-md" onclick="dis(5)">5</button>
+                <button class="  bg-[#1c415f] rounded-xl shadow-md" onclick="dis(6)">6</button>
+                <button class=" bg-[#1c415f] rounded-xl shadow-md" onclick="dis('-')">-</button>
+
+                <button class="  bg-[#1c415f] rounded-xl shadow-md " onclick="dis(1)">1</button>
+                <button class="  bg-[#1c415f] rounded-xl shadow-md " onclick="dis(2)">2</button>
+                <button class="  bg-[#1c415f] rounded-xl shadow-md " onclick="dis(3)">3</button>
+                <button class=" bg-[#1c415f] rounded-xl shadow-md " onclick="dis('+')">+</button>
+
+                <button class=" bg-[#1c415f] rounded-xl shadow-md" onclick="dis('%')">%</button>
+                <button class=" bg-[#1c415f] rounded-xl shadow-md" onclick="dis('000')">000</button>
+                <button class=" bg-[#1c415f] rounded-xl shadow-md " onclick="dis('.')">.</button>
+                <button class=" bg-[#1c415f] rounded-xl shadow-md" onclick="calculate()">=</button>
+
+            </div>
+
+
+
+
+        </div>
+
+    </div>
+
+    <script src="/js/calculator.js"></script
+</body>
+</html>
